@@ -217,7 +217,3 @@ minikube service <service-name>
 
 - [src/REPORT.MD](src/REPORT.MD) — подробный отчёт о развертывании и результатах
 - [src/example/microservices.yml](src/example/microservices.yml) — пример конфигурации микросервисов
-
-## 📄 Лицензия
-
-Проект создан в учебных целях.
